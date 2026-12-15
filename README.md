@@ -10,6 +10,7 @@ Each folder is one short link: `/<name>/index.html` redirects to the target.
 | arawpaperco.com/honeydo | Honey Do Cards sign-up page (MailerLite) |
 | arawpaperco.com/reset | Year-End Reset sign-up page (MailerLite) |
 | arawpaperco.com/main | Main sign-up page (free Tally Card + planning pages, Araw list) |
+| arawpaperco.com/newyear | New Year Starter Week page (a real page, not a redirect; built by Website\tools\build-newyear.js). /giving, /new-year and /NewYear land here via 404.html |
 
 Any capitalization works (/Main, /HoneyDo): 404.html lowercases the path and redirects; add new links to its list too.
 
